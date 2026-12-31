@@ -1,9 +1,10 @@
-const CACHE_NAME = "bible-arcade-v3.0";
+const CACHE_NAME = "bible-arcade-v3.1";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icon.svg"
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 // Install: cache core app files
